@@ -16,7 +16,6 @@ The solution uses the following Azure services:
 * Azure Blob Storage
 * Azure Function App
 * Azure Monitor
-* Azure Log Analytics Workspace
 * Azure Monitor Alerts
 * Azure Action Groups
 
@@ -47,10 +46,8 @@ The solution uses the following Azure services:
 * Azure Storage Accounts
 * Azure Blob Storage
 * Azure Monitor
-* Azure Log Analytics
 * Azure Monitor Alerts
 * Azure Action Groups
-* Python
 * Azure Portal
 
 ---
@@ -83,7 +80,7 @@ Stores copies of every protected file.
 
 ## 3. Azure Function
 
-Created a Python Azure Function responsible for automating the backup process.
+Created an Azure Logic App responsible for automating the backup process.
 
 Responsibilities include:
 
