@@ -36,7 +36,7 @@ The solution uses the following Azure services:
 
 # Architecture Diagram
 
-*Insert Architecture Diagram Here*
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/05c9f314-415b-442e-afd5-f98bf9bec6a2" />
 
 ---
 
@@ -157,13 +157,13 @@ Email Notification
 
 ### Resource Group
 
-*Resource Group Screenshot*
+<img width="935" height="702" alt="Resource Group 01" src="https://github.com/user-attachments/assets/4541e0ab-4ec8-455b-9e56-f176fe60d0b8" />
 
 ---
 
 ### Azure Storage Account
 
-*Storage Account Overview Screenshot*
+<img width="1093" height="479" alt="Storage Account Overview 02" src="https://github.com/user-attachments/assets/78f8efa2-b83f-4e32-b8e1-72c9d108872b" />
 
 ---
 
@@ -171,27 +171,27 @@ Email Notification
 
 #### Overview
 
-*Overview of Containers Screenshot*
+<img width="1050" height="304" alt="Overview of Containers - 03" src="https://github.com/user-attachments/assets/c0a12edd-2a9f-4c98-b1d6-059c3766b0c3" />
 
 #### Source File Container
 
-*Source Container Screenshot*
+<img width="1694" height="404" alt="source-files container - 03" src="https://github.com/user-attachments/assets/35613cdf-c6b8-43c6-979d-f1de4f1c06b9" />
 
 #### Backup File Container
 
-*Backup Container Screenshot*
+<img width="1685" height="404" alt="backup-files container - 03" src="https://github.com/user-attachments/assets/b4c71f69-d252-4210-90b8-959980621809" />
 
 ---
 
 ### Azure Logic App Design
 
-*Logic App Designer Screenshot*
+<img width="363" height="775" alt="Logic App Designer - 05" src="https://github.com/user-attachments/assets/b59af5d9-ebbf-400f-918b-5025014a50c9" />
 
 ---
 
 ### Successful Backup
 
-*Successful Run History Screenshot*
+<img width="851" height="526" alt="Successful Run History - 06" src="https://github.com/user-attachments/assets/fb82d616-da76-4d29-8e1d-fdf2849d472c" />
 
 ---
 
@@ -199,29 +199,29 @@ Email Notification
 
 #### Failed Run History
 
-*Failed Run History Screenshot*
+<img width="793" height="572" alt="Failed Run History - 07" src="https://github.com/user-attachments/assets/bec4d22b-87ca-49c9-9e64-d0df87ffce13" />
 
 #### Alert Rule Fired
 
-*Alert Rule Fired Screenshot*
+<img width="1110" height="374" alt="alert-rule-fired - 07" src="https://github.com/user-attachments/assets/be8dda23-ce66-4045-a3c2-8925eb4585ba" />
 
 ---
 
 ### Azure Monitor Alert Rule
 
-*Alert Rule Screenshot*
+<img width="1460" height="658" alt="Alert Rule -09" src="https://github.com/user-attachments/assets/a11881ef-ea2e-4fa9-879f-8feb279637a1" />
 
 ---
 
 ### Action Group
 
-*Action Group Screenshot*
+<img width="1010" height="501" alt="Action Group - 08" src="https://github.com/user-attachments/assets/e6986d0a-8483-408e-931c-8360a3dba36d" />
 
 ---
 
 ### Email Notification
 
-*Email Alert Screenshot*
+<img width="750" height="1001" alt="Email Alert Received - 09" src="https://github.com/user-attachments/assets/2ea0f965-0480-41f7-828e-0cf0bc4b46c1" />
 
 ---
 
