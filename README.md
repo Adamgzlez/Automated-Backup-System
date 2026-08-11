@@ -2,7 +2,7 @@
 
 ## Overview
 
-This project is a cloud-based automated backup solution built in Microsoft Azure. It automatically copies files from a source Azure Blob Storage container to a backup container, monitors backup operations, logs backup activity, and sends email notifications if a backup fails.
+This project is an enterprise-style automated backup solution built in Microsoft Azure. It automatically copies files between Azure Blob Storage containers, monitors backup activity, detects failures, and sends email notifications using Azure Monitor and Action Groups.
 
 The project demonstrates serverless automation, cloud storage management, monitoring, logging, and alerting using native Azure services.
 
@@ -14,18 +14,19 @@ The solution uses the following Azure services:
 
 * Azure Storage Account
 * Azure Blob Storage
-* Azure Function App
+* Azure Logic App
 * Azure Monitor
 * Azure Monitor Alerts
 * Azure Action Groups
+* Log Analytics
 
 ---
 
 # Workflow
 
 1. Files are uploaded to the source Blob Storage container.
-2. An Azure Function is triggered to begin the backup process.
-3. The Function copies each blob to the backup container.
+2. An Azure Logic App is triggered to begin the backup process.
+3. The App copies each blob to the backup container.
 4. Azure Monitor and Log Analytics record the backup activity.
 5. Azure Monitor checks for backup failures.
 6. If a failure is detected, an Azure Monitor Alert triggers an Action Group.
@@ -42,7 +43,7 @@ The solution uses the following Azure services:
 # Technologies Used
 
 * Microsoft Azure
-* Azure Functions
+* Azure Logic App
 * Azure Storage Accounts
 * Azure Blob Storage
 * Azure Monitor
@@ -78,7 +79,7 @@ Stores copies of every protected file.
 
 ---
 
-## 3. Azure Function
+## 3. Azure Logic App
 
 Created an Azure Logic App responsible for automating the backup process.
 
