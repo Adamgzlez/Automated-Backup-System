@@ -159,61 +159,66 @@ Email Notification
 
 ### Resource Group
 
-*Insert screenshot*
+<img width="935" height="702" alt="Resource Group 01" src="https://github.com/user-attachments/assets/fd7097f1-6331-42ae-b3ce-a01b037cfa9e" />
 
 ---
 
 ### Azure Storage Account
 
-*Insert screenshot*
+<img width="1093" height="479" alt="Storage Account Overview 02" src="https://github.com/user-attachments/assets/0e7e170f-17ca-4d7b-80cb-313b27423710" />
 
 ---
 
 ### Blob Containers
 
-*Insert screenshot*
+Overview
+<img width="1050" height="304" alt="Overview of Containers - 03" src="https://github.com/user-attachments/assets/7d59dc58-4a66-498b-a859-e764fe2d5a68" />
+
+Source File Containers
+<img width="1694" height="404" alt="source-files container - 03" src="https://github.com/user-attachments/assets/6e5f6b86-2894-43ef-9e06-03449cbb45d6" />
+
+Backup File Containers
+<img width="1685" height="404" alt="backup-files container - 03" src="https://github.com/user-attachments/assets/8cf9a0ac-fe93-4e39-8153-5c222c3d34e8" />
 
 ---
 
-### Azure Function
+### Azure Logic App Design
 
-*Insert screenshot*
-
----
-
-### Function Code
-
-*Insert screenshot*
+<img width="363" height="775" alt="Logic App Designer - 05" src="https://github.com/user-attachments/assets/9d647bad-741b-4fbb-a828-153f91340049" />
 
 ---
 
 ### Successful Backup
 
-*Insert screenshot showing copied blob*
+<img width="851" height="526" alt="Successful Run History - 06" src="https://github.com/user-attachments/assets/41f7a0e1-6119-4ae0-9d32-ee962926e449" />
 
 ---
 
-### Log Analytics Query
+### Failed Backup
 
-*Insert screenshot*
+Failed Run History
+<img width="793" height="572" alt="Failed Run History - 07" src="https://github.com/user-attachments/assets/1c98ceea-5ff4-4480-ae8e-a5a86c646de9" />
+
+Alert Rule Fired
+<img width="1110" height="374" alt="alert-rule-fired - 07" src="https://github.com/user-attachments/assets/372dac9b-3174-41a2-a938-370cec0843ce" />
 
 ---
 
 ### Azure Monitor Alert Rule
 
-*Insert screenshot*
+<img width="1460" height="658" alt="Alert Rule -09" src="https://github.com/user-attachments/assets/8718af46-0af1-4731-9473-1ff88488bd7d" />
 
 ---
 
 ### Action Group
 
-*Insert screenshot*
+<img width="1010" height="501" alt="Action Group - 08" src="https://github.com/user-attachments/assets/02711fb2-c2ee-4872-87ad-57f560495eb1" />
 
 ---
 
 ### Email Notification
 
-*Insert screenshot*
+<img width="750" height="1001" alt="Email Alert Received - 09" src="https://github.com/user-attachments/assets/f5e2a685-2cae-4435-aa22-83df5c33ecf9" />
 
 ---
 
